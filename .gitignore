@@ -1,0 +1,36 @@
+# Build output
+src/**/bin/
+src/**/obj/
+*.dll
+*.pdb
+*.deps.json
+*.runtimeconfig.json
+
+# Timer EXE (keep)
+!tools/0delay-timer.exe
+
+# Backup files (contain registry data)
+backup/*.reg
+backup/*.json
+
+# Logs
+0delay_log.txt
+*.log
+
+# Temp
+*.tmp
+*.cache
+*.user
+.vs/
+
+# IDE
+*.suo
+*.userosscache
+*.sln.docstates
+
+# NuGet
+**/packages/
+
+# OS
+Thumbs.db
+Desktop.ini

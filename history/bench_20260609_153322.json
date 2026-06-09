@@ -1,0 +1,11 @@
+{
+  "Timestamp": "2026-06-09T15:33:22.0653501+02:00",
+  "TimerMs": 0.0,
+  "AvgJitterMs": 0.433,
+  "MaxJitterMs": 0.57,
+  "DpcUs": null,
+  "IsrPercent": null,
+  "PowerPlan": "",
+  "Samples": 1000,
+  "Mode": "safe"
+}
